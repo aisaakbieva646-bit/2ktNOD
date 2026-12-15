@@ -1,0 +1,8 @@
+название        name
+бренд           brand
+категория       category
+цена            price
+объем           volume
+цвет            color
+тип             type
+фото            image
